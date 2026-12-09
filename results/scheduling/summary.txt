@@ -1,0 +1,9 @@
+Queue timing comparison (ms; median of three per-burst P95s)
+   C   Client_TTFT   Engine_TTFT   Before_schedule   Schedule_to_first
+   4         40.15         36.81             18.10               33.76
+  32       5268.67       5238.63           5219.62               36.42
+Matched stages of ONE actual engine-P95 request from the median engine-P95 round:
+round-2-c4 request 76: 36.81 ms = 18.10 ms before first scheduling (49.2%) + 18.71 ms from first scheduling to first engine token.
+round-2-c32 request 73: 5238.63 ms = 5219.62 ms before first scheduling (99.6%) + 19.01 ms from first scheduling to first engine token.
+Before_schedule includes work before the first scheduling decision.
+Client and engine P95s are separate cohort statistics.

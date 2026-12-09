@@ -1,0 +1,30 @@
+{
+  "url": "http://127.0.0.1:8000/v1/chat/completions",
+  "request": {
+    "model": "Qwen2.5-1.5B-Instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请详细解释 GPU 推理服务中的显存、KV Cache 和动态批处理。\n请保持回答完整。\n请保持回答完整。\n请保持回答完整。\n请保持回答完整。\n"
+      }
+    ],
+    "max_tokens": 128,
+    "temperature": 0.0,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "ignore_eos": true
+  },
+  "client_concurrency": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "repeats": 3,
+  "warmup_requests": 5,
+  "summary": "Median of three trial statistics. Each trial is one simultaneous burst."
+}

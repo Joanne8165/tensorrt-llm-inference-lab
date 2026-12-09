@@ -1,0 +1,5 @@
+aiohttp>=3.9
+matplotlib>=3.7
+numpy>=1.24
+nvidia-ml-py>=12.535
+requests>=2.31
